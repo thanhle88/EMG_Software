@@ -1,4 +1,4 @@
-# EMG Processing and Factor Analysis
+# EMG Processing and Factor Analysis for Physical Action Classification from EMG Recordings
 
 A **Web-based application** for multichannel electromyography (EMG) preprocessing, factor analysis, feature engineering, classification, and comparative benchmarking.
 
