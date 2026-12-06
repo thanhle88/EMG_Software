@@ -175,7 +175,7 @@ For LOSO experiments, prepare recordings with correct subject identifiers. When 
 
 ## User Manual
 
-A detailed user manual is available at [Link](https://xyz)
+A detailed user manual is available at [Link](https://github.com/thanhle88/EMG_Software/blob/main/EMG-PY_User_Manual.pdf)
 
 ## Troubleshooting
 
